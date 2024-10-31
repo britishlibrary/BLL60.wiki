@@ -51,7 +51,7 @@ The table below lists the records with errors
 | 015262183 | Not present | Not present | YD.2008.a.9549 | 004 and LKR not present |
 | 015086620 | 013383970 | Incorrectly coded 013383970 | YF.2008.a.25005 | LKR subfield b incorrectly coded as \$$b<br/>i.e. with literal dollar sign as subfield code<br/>```=LKR  \\$aHOL$lBLL01${dollar}b013383970``` |
 | 015417831 | 014910664 | Incorrectly coded 014910664 | YF.2009.a.13845 | LKR subfield b incorrectly coded as \$$b<br/>i.e. with literal dollar sign as subfield code<br/>```=LKR  \\$aHOL$lBLL01${dollar}b014910664``` |
-| 000013208 | 0000124575 | 000012457 | P.701/341 | Extra leading 0 in 004 |
+| 000013208 | 0000124575 | 000012457 | P.701/341 | Extra characters at end of 004 |
 | 005777718 | 005570297NGDOM | 005570297 | 852 without subfield j | Extra characters at end of 004 |
 | 007092335 | 007247824x. | 007247824 | ZK.9.b.10760 | Extra characters at end of 004 |
 | 007696549 | 007888538ED\KINGDOM007888538 | 007888538 | AR.1427 | Extra characters at end of 004 |
