@@ -11,7 +11,7 @@ A list of record IDs can be downloaded from [Reports/BLL60_Invalid-records.txt](
 
 There are 2 records where there are errors in the Leader meaning that the record cannot be parsed correctly. These records may need to be editing from within an LMS, or may need to be deleted and replaced.
 
-013565242 contains non-ASCII codes in the Leader. Characters lÌŒ have been used in place of nu in positions 05 and 06. Each character in the Leader is supposed to take up one Hexadecimal (Hex) code. l takes one Hex code, but Ì and Œ each take up _two_ Hex codes, meaning that a computer trying to parse the record will see that the Leader is three characters longer than normal.
+**013565242** contains non-ASCII codes in the Leader. Characters lÌŒ have been used in place of nu in positions 05 and 06. Each character in the Leader is supposed to take up one Hexadecimal (Hex) code. l takes one Hex code, but Ì and Œ each take up _two_ Hex codes, meaning that a computer trying to parse the record will see that the Leader is three characters longer than normal.
 
 The Leader should probably be
 ```=LDR  00513nu  a2200169un 4500```
@@ -38,7 +38,7 @@ The Leader should probably be
 
 </details>
 
-Similarly, 018372263 contains character ع (Unicode character \u0639) in position 17. Not only does this take up two Hex codes, it is also normally included as part of script read from right to left!
+Similarly, **018372263** contains character ع (Unicode character \u0639) in position 17. Not only does this take up two Hex codes, it is also normally included as part of script read from right to left!
 
 The Leader should probably be
 ```=LDR  00507nu  a2200157un 4500```
@@ -68,7 +68,7 @@ The Leader should probably be
 
 There are 2 records where there are errors in the subfield coding which cause problems when trying to parse the records. These records may need to be editing from within an LMS, or may need to be deleted and replaced.
 
-Record 005032592 is missing indicators from field 562, which means that the first subfield delimiter and subfield code are interpreted as indicators, and lost from the field.
+**005032592** is missing indicators from field 562, which means that the first subfield delimiter and subfield code are interpreted as indicators, and lost from the field.
 
 <details>
 
@@ -96,7 +96,7 @@ Record 005032592 is missing indicators from field 562, which means that the firs
 
 </details>
 
-A similar problem occurs in field 866 of record 008894371.
+A similar problem occurs in field 866 of record **008894371**.
 
 <details>
 
