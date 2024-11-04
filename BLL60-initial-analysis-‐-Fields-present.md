@@ -260,4 +260,6 @@ The following fields are defined, but are either (a) not used in BLL60, or (b) n
 | 878 | Item Information − Indexes | Data field | | 
 | 883 | Metadata Provenance | Data field | | 
 | 884 | Description Conversion Information | Data field | | 
+| SMS | Shelfmark Sequence number | Local data field | obsolete |
+
 </details
