@@ -191,3 +191,56 @@ Invalid field tags are marked with a red exclamation mark ❗
 | XXX :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 
 </details>
+
+***
+
+## Count of of invalid and obsolete field tags
+
+The table below lists the number of records, and the number of fields, containing invalid or obsolete fields field tags, broken down into the 18 files which make up the BLL01 export.
+
+See [recommendations](https://github.com/britishlibrary/BLL60/wiki/Recommendations-for-fields-with-invalid-tags) page for suggested actions.
+
+| File | Number of records | Number of fields |
+| ---- | ----------------- | ---------------- |
+| 1 | 1 | 1 |
+| 2 | 4 | 4 |
+| 3 | 1 | 1 |
+| 4 | 6 | 6 |
+| 5 | 6 | 6 |
+| 6 | 0 | 0 |
+| 7 | 4 | 5 |
+| 8 | 1 | 1 |
+| 9 | 8 | 9 |
+| 10 | 5 | 5 |
+| 11 | 6 | 6 |
+| 12 | 13 | 14 |
+| 13 | 12 | 12 |
+| 14 | 12 | 14 |
+| 15 | 10 | 10 |
+| 16 | 1 | 1 |
+| 17 | 35 | 61 |
+| 18 | 14 | 15 |
+| 19 | 11 | 13 |
+| 20 | 24 | 24 |
+| 21 | 29 | 40 |
+| 22 | 20 | 26 |
+| 23 | 42 | 44 |
+| 24 | 47 | 48 |
+| 25 | 1,179 | 1,203 |
+| **TOTAL** | **1,491** | **1,569** |
+
+***
+
+## Fields not present
+
+The following fields are defined, but are either (a) not used in BLL60, or (b) not exported from Aleph
+
+<details>
+
+<summary><b>Table of fields</b> <i>(click to expand)</i></summary>
+
+| Field tag | Name | Type | Obsolete? |
+| --------- | ---- | ---- | --------- |
+|  | |  |  |
+
+</details
