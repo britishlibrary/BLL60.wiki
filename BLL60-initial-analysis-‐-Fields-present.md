@@ -241,6 +241,23 @@ The following fields are defined, but are either (a) not used in BLL60, or (b) n
 
 | Field tag | Name | Type | Obsolete? |
 | --------- | ---- | ---- | --------- |
-|  | |  |  |
-
+| 010 | Library of Congress Control Number | Data field | | 
+| 014 | Linkage Number | Data field | | 
+| 017 | Copyright or Legal Deposit Number | Data field | | 
+| 022 | International Standard Serial Number | Data field | | 
+| 023 | Cluster ISSN | Data field | | 
+| 024 | Other Standard Identifier | Data field | | 
+| 027 | Standard Technical Report Number | Data field | | 
+| 030 | CODEN Designation | Data field | | 
+| 066 | Character Sets Present | Data field | | 
+| 347 | Digital File Characteristics | Data field | | 
+| 361 | Structured Ownership and Custodial History | Data field | | 
+| 841 | Holdings Coded Data Values | Data field | | 
+| 842 | Textual Physical Form Designator | Data field | | 
+| 844 | Name of Unit | Data field | | 
+| 864 | Enumeration and Chronology − Supplementary Material | Data field | | 
+| 877 | Item Information − Supplementary Material | Data field | | 
+| 878 | Item Information − Indexes | Data field | | 
+| 883 | Metadata Provenance | Data field | | 
+| 884 | Description Conversion Information | Data field | | 
 </details
