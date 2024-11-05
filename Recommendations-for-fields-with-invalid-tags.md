@@ -9,37 +9,37 @@
 | 052 | 2 | 005223343 - move to 082 in bib record<br/>005637462 - Delete (duplicates 852)| |
 | 56  | 1 | Move to 562 | |
 | 057 | 1 | Move to 957 | |
-| 072 | 1 | | |
-| 86  | 1 | | |
-| 100 | 1 | | |
-| 101 | 1 | | |
-| 200 | 1 | | |
-| 240 | 1 | | |
-| 245 | 5 | | |
-| 246 | 1 | | |
-| 260 | 2 | | |
-| 264 | 1 | | |
-| 300 | 4 | | |
-| 336 | 1 | | |
-| 340 | 2 | | |
-| 362 | 1 | | |
-| 440 | 1 | | |
-| 490 | 1 | | |
-| 500 | 15 | | |
-| 501 | 3 | | |
-| 504 | 2 | | |
-| 521 | 1 | | |
-| 531 | 1 | | |
-| 536 | 1 | | |
-| 540 | 1 | | |
-| 546 | 1 | | |
-| 566 | 1 | | |
-| 580 | 1 | | |
-| 581 | 1 | | |
-| 582 | 1 | | |
-| 585 | 4 | | |
-| 595 | 1 | | |
-| 596 | 405 | | |
+| 072 | 1 | Delete | |
+| 86  | 1 | Move to 866 | Note about microfilm; field 833 may be more appropriate, but BL policy seems to be to use 866 |
+| 100 | 1 | Move to bib record | |
+| 101 | 1 | Delete | Duplicates 001 |
+| 200 | 1 | Delete | |
+| 240 | 1 | Move to bib record | |
+| 245 | 5 | 003013574, 003064091 -  Move to 866<br/>013309807, 016312055, 019317061 - Move to bib record | |
+| 246 | 1 | Move to bib record | |
+| 260 | 2 | Move to bib record | |
+| 264 | 1 | Move to bib record | |
+| 300 | 4 | Move to bib record | |
+| 336 | 1 | Move to bib record | |
+| 340 | 2 | Move to bib record | |
+| 362 | 1 | Move to 866 | |
+| 440 | 1 | Move to bib record | 2 instances in the same record; only one needs to be moved to the bib |
+| 490 | 1 | Move to bib record | |
+| 500 | 15 | 001016646, 002547937 - Move to 562<br/>010543806 - Delete<br/>003360183 - Move to 866<br/>013309807, 015935534, 015980882, 016223356, 016223359, 016304686, 016581045, 016922576, 017687670, 019192591, 019317061 - Move to bib record | |
+| 501 | 3 | May indicate that bib records could be merged - check | 013567094, 018109055, 018109078 - the last two seem to be a pair, both with shelfmark Arab.B.114 |
+| 504 | 2 | Move to bib record | |
+| 521 | 1 | Move to 562 | |
+| 531 | 1 | Move to 563 | |
+| 536 | 1 | Split between 561 and 563 | |
+| 540 | 1 | Move to bib record | |
+| 546 | 1 | Move to bib record | |
+| 566 | 1 | Move to 561 | |
+| 580 | 1 | Move to bub record | |
+| 581 | 1 | Move to bib record | Consider whether 510 is more appropriate than 581 |
+| 582 | 1 | Move to 562 | |
+| 585 | 4 | Move to bib record | Holdings record feels more appropriate, but field 585 is not defined in the holdings format |
+| 595 | 1 | ❓  | ```=595  \\$aNo longer required DSC```<br/>Check with someone from UKRR ? |
+| 596 | 405 | ❓ | Seem to occur in records with external links? |
 | 597 | 1 | Move to 957 | |
 | 600 | 1 | | |
 | 648 | 1 | | |
