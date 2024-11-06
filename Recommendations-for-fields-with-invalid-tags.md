@@ -21,7 +21,7 @@
 | 264 | 1 | Move to bib record | |
 | 300 | 4 | Move to bib record | |
 | 336 | 1 | Move to bib record | |
-| 340 | 2 | Move to bib record | |
+| 340 | 2 | Delete | Data already present in bib record |
 | 362 | 1 | Move to 866 | |
 | 440 | 1 | Move to bib record | 2 instances in the same record; only one needs to be moved to the bib |
 | 490 | 1 | Move to bib record | |
@@ -34,41 +34,41 @@
 | 540 | 1 | Move to bib record | |
 | 546 | 1 | Move to bib record | |
 | 566 | 1 | Move to 561 | |
-| 580 | 1 | Move to bub record | |
-| 581 | 1 | Move to bib record | Consider whether 510 is more appropriate than 581 |
+| 580 | 1 | Move to bib record | |
+| 581 | 1 | Move to bib record | 510 is probably more appropriate than 581 |
 | 582 | 1 | Move to 562 | |
 | 585 | 4 | Move to bib record | Holdings record feels more appropriate, but field 585 is not defined in the holdings format |
 | 595 | 1 | ❓  | ```=595  \\$aNo longer required DSC```<br/>Check with someone from UKRR ? |
 | 596 | 405 | ❓ | Seem to occur in records with external links? |
 | 597 | 1 | Move to 957 | |
-| 600 | 1 | | |
-| 648 | 1 | | |
-| 650 | 5 | | |
-| 651 | 3 | | |
-| 652 | 7 | | |
-| 653 | 1 | | |
-| 655 | 1 | | |
-| 690 | 11 | | |
-| 695 | 1 | | |
-| 700 | 4 | | |
-| 830 | 3 | | |
-| 851 | 1 | | |
-| 859 | 1 | | |
-| 861 | 1 | | |
-| 862 | 2 | | |
-| 886 | 3 | | |
-| 938 | 1 | | |
-| 945 | 1 | | |
-| 948 | 3 | | |
+| 600 | 1 | Move to bib record | |
+| 648 | 1 | Move to bib record | |
+| 650 | 5 | Move to bib record | |
+| 651 | 3 | 019028587 - Move to 561<br/>019925262 - Move to 562<br/>Others - Move to bib record | |
+| 652 | 7 | Move to 562 | |
+| 653 | 1 | Move to 563 | |
+| 655 | 1 | Move to bib record | |
+| 690 | 11 | Move to bib record | |
+| 695 | 1 | ❓ | Do not recognise ```=695  \\$aNCL/SM/939 *1533*``` |
+| 700 | 4 | Move to bib record | |
+| 830 | 3 | Move to bib record | Check that series title is represented in 490 |
+| 851 | 1 | Move to 852 | |
+| 859 | 1 | Move to bib record | |
+| 861 | 1 | Move to 561 | |
+| 862 | 2 | Move to 562 | |
+| 886 | 3 | Move to 866 | |
+| 938 | 1 | ❓ | Do not recognise ```=938  \\$aOtto Harrassowitz$bHARR$nhar040152134$c128.35 EUR``` |
+| 945 | 1 | Move to bib record | |
+| 948 | 3 | Delete | OCLC local field presumably imported in error |
 | 956 | 5 | 018434082, 019066487, 019656729 - Move to 562;<br/>013271416, 013287061 - Move to 957 | |
 | 967 | 1 | Move to 957 | |
-| 979 | 1 | | |
-| 989 | 1 | | |
-| 994 | 2 | | |
-| 999 | 787 | | |
-| `01 | 1 | | |
-| 006 | 1 | | |
-| 00E | 2 | | |
+| 979 | 1 | Delete | |
+| 989 | 1 | Move to 980 | |
+| 994 | 2 | Delete | OCLC local field presumably imported in error |
+| 999 | 787 | Delete | All fields empty, of the form ```=999  \\``` |
+| `01 | 1 | Delete | No data in field |
+| 006 | 1 | Move to bib record | |
+| 00E | 2 | Delete | No data in field |
 | 019 | 1 | | |
 | 021 | 13 | | |
 | 029 | 1 | | |
