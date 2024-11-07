@@ -2,6 +2,10 @@
 
 | Field | Number of records | Recommendation | Notes |
 | ----- | ----------------- | -------------- | ----- |
+| 006 | 1 | Move to bib record | |
+| 019 | 1 | Delete | |
+| 021 | 13 | Delete | |
+| 029 | 1 | Delete | |
 | 041 | 2 | Move to bib record | |
 | 042 | 17 | Delete | Cannot move to the bib record as we cannot be sure that the authentication code applies to it |
 | 043 | 1 | Move to bib record | |
@@ -67,11 +71,7 @@
 | 994 | 2 | Delete | OCLC local field presumably imported in error |
 | 999 | 787 | Delete | All fields empty, of the form ```=999  \\``` |
 | `01 | 1 | Delete | No data in field |
-| 006 | 1 | Move to bib record | |
 | 00E | 2 | Delete | No data in field |
-| 019 | 1 | Delete | |
-| 021 | 13 | Delete | |
-| 029 | 1 | Delete | |
 | 0O8 | 1 | Delete | |
 | 85Y | 1 | Move to 852 | |
 | 8SM | 1 | Delete | |
