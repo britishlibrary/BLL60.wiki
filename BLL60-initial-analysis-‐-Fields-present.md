@@ -7,6 +7,7 @@ The table below lists all fields found in BLL60, along with:
 * The total number of instances of the field
 
 Invalid field tags are marked with a red exclamation mark ❗ 
+
 Fields which are valid for the holdings format, but which are not normally used by the BL are marked with an asterisk ✳️ 
 
 <details>
