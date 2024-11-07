@@ -42,7 +42,7 @@
 | 581 | 1 | Move to bib record | 510 is probably more appropriate than 581 |
 | 582 | 1 | Move to 562 | |
 | 585 | 4 | Move to bib record | Holdings record feels more appropriate, but field 585 is not defined in the holdings format |
-| 595 | 1 | ❓  | ```=595  \\$aNo longer required DSC```;<br/>Check with someone from UKRR ? |
+| 595 | 1 | Move to 985  | |
 | 596 | 405 | ❓ | Seem to occur in records with external links? |
 | 597 | 1 | Move to 957 | |
 | 600 | 1 | Move to bib record | |
