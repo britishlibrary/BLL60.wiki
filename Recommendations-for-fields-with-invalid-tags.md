@@ -6,7 +6,7 @@
 | 042 | 17 | Delete | Cannot move to the bib record as we cannot be sure that the authentication code applies to it |
 | 043 | 1 | Move to bib record | |
 | 050 | 1 | Move to bib record | |
-| 052 | 2 | 005223343 - move to 082 in bib record<br/>005637462 - Delete (duplicates 852)| |
+| 052 | 2 | 005223343 - Move to 082 in bib record;<br/>005637462 - Delete (duplicates 852)| |
 | 56  | 1 | Move to 562 | |
 | 057 | 1 | Move to 957 | |
 | 072 | 1 | Delete | |
@@ -15,7 +15,7 @@
 | 101 | 1 | Delete | Duplicates 001 |
 | 200 | 1 | Delete | |
 | 240 | 1 | Move to bib record | |
-| 245 | 5 | 003013574, 003064091 -  Move to 866<br/>013309807, 016312055, 019317061 - Move to bib record | |
+| 245 | 5 | 003013574, 003064091 -  Move to 866;<br/>013309807, 016312055, 019317061 - Move to bib record | |
 | 246 | 1 | Move to bib record | |
 | 260 | 2 | Move to bib record | |
 | 264 | 1 | Move to bib record | |
@@ -25,8 +25,8 @@
 | 362 | 1 | Move to 866 | |
 | 440 | 1 | Move to bib record | 2 instances in the same record; only one needs to be moved to the bib |
 | 490 | 1 | Move to bib record | |
-| 500 | 15 | 001016646, 002547937 - Move to 562<br/>010543806 - Delete<br/>003360183 - Move to 866<br/>013309807, 015935534, 015980882, 016223356, 016223359, 016304686, 016581045, 016922576, 017687670, 019192591, 019317061 - Move to bib record | |
-| 501 | 3 | May indicate that bib records could be merged - check | 013567094, 018109055, 018109078 - the last two seem to be a pair, both with shelfmark Arab.B.114 |
+| 500 | 15 | 001016646, 002547937 - Move to 562;<br/>010543806 - Delete;<br/>003360183 - Move to 866;<br/>013309807, 015935534, 015980882, 016223356, 016223359, 016304686, 016581045, 016922576, 017687670, 019192591, 019317061 - Move to bib record | |
+| 501 | 3 | Move to bib record | 013567094, 018109055, 018109078 - the last two seem to be a pair, both with shelfmark Arab.B.114 |
 | 504 | 2 | Move to bib record | |
 | 521 | 1 | Move to 562 | |
 | 531 | 1 | Move to 563 | |
@@ -38,26 +38,26 @@
 | 581 | 1 | Move to bib record | 510 is probably more appropriate than 581 |
 | 582 | 1 | Move to 562 | |
 | 585 | 4 | Move to bib record | Holdings record feels more appropriate, but field 585 is not defined in the holdings format |
-| 595 | 1 | ❓  | ```=595  \\$aNo longer required DSC```<br/>Check with someone from UKRR ? |
+| 595 | 1 | ❓  | ```=595  \\$aNo longer required DSC```;<br/>Check with someone from UKRR ? |
 | 596 | 405 | ❓ | Seem to occur in records with external links? |
 | 597 | 1 | Move to 957 | |
 | 600 | 1 | Move to bib record | |
 | 648 | 1 | Move to bib record | |
-| 650 | 5 | Move to bib record | |
-| 651 | 3 | 019028587 - Move to 561<br/>019925262 - Move to 562<br/>Others - Move to bib record | |
+| 650 | 5 | 018658567, 007851451 - Delete (not appropriate);<br/>Others - Move to bib record | |
+| 651 | 3 | 019028587 - Move to 561;<br/>019925262 - Move to 562;<br/>Others - Move to bib record | |
 | 652 | 7 | Move to 562 | |
 | 653 | 1 | Move to 563 | |
 | 655 | 1 | Move to bib record | |
-| 690 | 11 | Move to bib record | |
+| 690 | 11 | Delete | Already present in bib record |
 | 695 | 1 | ❓ | Do not recognise ```=695  \\$aNCL/SM/939 *1533*``` |
 | 700 | 4 | Move to bib record | |
 | 830 | 3 | Move to bib record | Check that series title is represented in 490 |
 | 851 | 1 | Move to 852 | |
-| 859 | 1 | Move to bib record | |
+| 859 | 1 | Delete | Already present in bib record |
 | 861 | 1 | Move to 561 | |
 | 862 | 2 | Move to 562 | |
 | 886 | 3 | Move to 866 | |
-| 938 | 1 | ❓ | Do not recognise ```=938  \\$aOtto Harrassowitz$bHARR$nhar040152134$c128.35 EUR``` |
+| 938 | 1 | Delete | Local field from Harrassowitz (publisher) ```=938  \\$aOtto Harrassowitz$bHARR$nhar040152134$c128.35 EUR``` |
 | 945 | 1 | Move to bib record | |
 | 948 | 3 | Delete | OCLC local field presumably imported in error |
 | 956 | 5 | 018434082, 019066487, 019656729 - Move to 562;<br/>013271416, 013287061 - Move to 957 | |
@@ -69,30 +69,30 @@
 | `01 | 1 | Delete | No data in field |
 | 006 | 1 | Move to bib record | |
 | 00E | 2 | Delete | No data in field |
-| 019 | 1 | | |
-| 021 | 13 | | |
-| 029 | 1 | | |
-| 0O8 | 1 | | |
-| 85Y | 1 | | |
-| 8SM | 1 | | |
-| A01 | 1 | | |
-| A05 | 7 | | |
-| A52 | 7 | | |
-| ACN | 1 | | |
-| AKR | 1 | | |
-| AT  | 1 | | |
-| B01 | 1 | | |
-| BUF | 4 | | |
-| C52 | 12 | | |
-| cat | 1 | | |
-| CFI | 1 | | |
-| D01 | 7 | | |
-| E01 | 4 | | |
-| E08 | 1 | | |
-| E52 | 1 | | |
-| EC  | 1 | | |
-| EKR | 3 | | |
-| EXP | 1 | | |
+| 019 | 1 | Delete | |
+| 021 | 13 | Delete | |
+| 029 | 1 | Delete | |
+| 0O8 | 1 | Delete | |
+| 85Y | 1 | Move to 852 | |
+| 8SM | 1 | Delete | |
+| A01 | 1 | Delete | |
+| A05 | 7 | Delete | |
+| A52 | 7 | Move to 852 | |
+| ACN | 1 | Delete | |
+| AKR | 1 | Delete | |
+| AT  | 1 | Delete | |
+| B01 | 1 | Delete | |
+| BUF | 4 | Delete | Looks more like a FIN field than a BUF field |
+| C52 | 12 | Move to or merge with 852 | |
+| cat | 1 | Delete | |
+| CFI | 1 | Delete | Cannot be sure that it would be appropriate in bib record |
+| D01 | 7 | Delete | |
+| E01 | 4 | Delete | |
+| E08 | 1 | Delete | |
+| E52 | 1 | Delete | |
+| EC  | 1 | Delete | |
+| EKR | 3 | Delete | Duplicates LKR |
+| EXP | 1 | :question: Move to bib record | Check whether this is correct (007183258) |
 | FIN | 75 | | |
 | G01 | 1 | | |
 | G61 | 1 | | |
