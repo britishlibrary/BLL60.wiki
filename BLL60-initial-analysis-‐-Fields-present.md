@@ -7,6 +7,7 @@ The table below lists all fields found in BLL60, along with:
 * The total number of instances of the field
 
 Invalid field tags are marked with a red exclamation mark ❗ 
+Fields which are valid for the holdings format, but which are not normally used by the BL are marked with an asterisk ✳️ 
 
 <details>
 
@@ -15,16 +16,16 @@ Invalid field tags are marked with a red exclamation mark ❗
 | Field tag | Name | Type | Obsolete? | Number of records | Number of fields |
 | --------- | ---- | ---- | --------- | ----------------- | ---------------- |
 | 001 | Control Number | Control field |  | 18515671 | 18515671 |
-| 003 | Control Number Identifier | Control field |  | 59 | 59 |
+| 003 | Control Number Identifier | ✳️ Control field |  | 59 | 59 |
 | 004 | Control Number for Related Bibliographic Record | Control field |  | 18515653 | 18515653 |
 | 005 | Date and Time of Latest Transaction | Control field |  | 18515671 | 18515671 |
 | 007 | Physical Description Fixed Field | Control field |  | 72425 | 72425 |
 | 008 | Fixed-Length Data Elements | Control field |  | 18515668 | 18515668 |
 | 009 | Document Supply Information Codes | Local control field |  | 406122 | 406127 |
-| 016 | National Bibliographic Agency Control Number | Data field |  | 1 | 1 |
-| 020 | International Standard Book Number | Data field |  | 3 | 5 |
-| 035 | System Control Number | Data field |  | 2 | 2 |
-| 040 | Record Source | Data field |  | 20 | 20 |
+| 016 | National Bibliographic Agency Control Number | ✳️ Data field |  | 1 | 1 |
+| 020 | International Standard Book Number | ✳️ Data field |  | 3 | 5 |
+| 035 | System Control Number | ✳️ Data field |  | 2 | 2 |
+| 040 | Record Source | ✳️ Data field |  | 20 | 20 |
 | 041 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 2 | 2 |
 | 042 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 17 | 17 |
 | 043 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
@@ -44,8 +45,8 @@ Invalid field tags are marked with a red exclamation mark ❗
 | 264 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 | 300 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 4 | 4 |
 | 336 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
-| 337 | Media Type | Data field |  | 2 | 2 |
-| 338 | Carrier Type | Data field |  | 2 | 2 |
+| 337 | Media Type | ✳️ Data field |  | 2 | 2 |
+| 338 | Carrier Type | ✳️ Data field |  | 2 | 2 |
 | 340 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 2 | 2 |
 | 362 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 | 440 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 2 |
@@ -53,13 +54,13 @@ Invalid field tags are marked with a red exclamation mark ❗
 | 500 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 15 | 15 |
 | 501 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 3 | 3 |
 | 504 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 2 | 2 |
-| 506 | Restrictions on Access Note | Data field |  | 52 | 52 |
+| 506 | Restrictions on Access Note | ✳️ Data field |  | 52 | 52 |
 | 521 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 | 531 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 | 536 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
-| 538 | System Details Note | Data field |  | 45 | 45 |
+| 538 | System Details Note | ✳️ Data field |  | 45 | 45 |
 | 540 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
-| 541 | Immediate Source of Acquisition Note | Data field |  | 158 | 160 |
+| 541 | Immediate Source of Acquisition Note | ✳️ Data field |  | 158 | 160 |
 | 546 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 | 561 | Ownership and Custodial History | Data field |  | 112152 | 118882 |
 | 562 | Copy and Version Identification Note | Data field |  | 47355 | 49152 |
@@ -94,7 +95,7 @@ Invalid field tags are marked with a red exclamation mark ❗
 | 854 | Captions and Pattern - Supplementary Material | Data field |  | 13 | 26 |
 | 855 | Captions and Pattern - Indexes | Data field |  | 8 | 13 |
 | 856 | Electronic Location and Access | Data field |  | 574 | 581 |
-| 857 | Electronic Archive Location and Access | Data field |  | 1 | 1 |
+| 857 | Electronic Archive Location and Access | ✳️ Data field |  | 1 | 1 |
 | 859 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 | 861 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 | 862 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 2 | 2 |
@@ -104,7 +105,7 @@ Invalid field tags are marked with a red exclamation mark ❗
 | 867 | Textual Holdings - Supplementary Material | Data field |  | 2 | 2 |
 | 868 | Textual Holdings - Indexes | Data field |  | 3 | 3 |
 | 876 | Item Information - Basic Bibliographic Unit | Data field |  | 13 | 13 |
-| 880 | Alternate Graphic Representation | Data field |  | 3 | 7 |
+| 880 | Alternate Graphic Representation | ✳️ Data field |  | 3 | 7 |
 | 886 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 3 | 3 |
 | 903 | SFX link | Local data field |  | 2033948 | 2033948 |
 | 938 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
