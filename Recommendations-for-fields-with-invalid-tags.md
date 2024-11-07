@@ -76,9 +76,9 @@
 | 85Y | 1 | Move to 852 | |
 | 8SM | 1 | Delete | |
 | A01 | 1 | Delete | |
-| A05 | 7 | Delete | |
+| A05 | 7 | Delete | No data in field |
 | A52 | 7 | Move to 852 | |
-| ACN | 1 | Delete | |
+| ACN | 1 | Move to AQN | |
 | AKR | 1 | Delete | |
 | AT  | 1 | Delete | |
 | B01 | 1 | Delete | |
@@ -92,34 +92,34 @@
 | E52 | 1 | Delete | |
 | EC  | 1 | Delete | |
 | EKR | 3 | Delete | Duplicates LKR |
-| EXP | 1 | :question: Move to bib record | Check whether this is correct (007183258) |
-| FIN | 75 | | |
-| G01 | 1 | | |
-| G61 | 1 | | |
-| G62 | 1 | | |
-| GKR | 9 | | |
-| HMN | 3 | | |
-| I01 | 2 | | |
-| J01 | 1 | | |
-| L R | 1 | | |
-| L52 | 3 | | |
-| LCR | 1 | | |
-| LET | 1 | | |
-| M01 | 1 | | |
-| NPA | 1 | | |
-| NPL | 1 | | |
-| NQN | 1 | | |
-| OA1 | 1 | | |
-| P01 | 8 | | |
-| PKR | 13 | | |
-| Q01 | 2 | | |
-| SF= | 2 | | |
-| SID | 2 | | |
-| SML | 1 | | |
-| SNK | 1 | | |
-| SRC | 1 | | |
-| TAG | 1 | | |
-| TEM | 1 | | |
-| TOC | 1 | | |
-| X01 | 2 | | |
-| XXX | 1 | | |
+| EXP | 1 | :question: Move to bib record | Check whether this is correct (bib 007183258) |
+| FIN | 75 | Delete | Cannot be sure that it would be appropriate in bib record |
+| G01 | 1 | Delete | Duplicates 001 |
+| G61 | 1 | Move to 561 | |
+| G62 | 1 | ❓ check | Should be 562 note, but shelfmark in note does not match record (016264661; bib 012651442) |
+| GKR | 9 | Delete | Duplicates LKR |
+| HMN | 3 | Delete | |
+| I01 | 2 | Delete | Duplicates 001 |
+| J01 | 1 | Delete | Duplicates 001 |
+| L R | 1 | Delete | Duplicates LKR |
+| L52 | 3 | Move to or merge with 852 | |
+| LCR | 1 | Delete | Duplicates LKR |
+| LET | 1 | Delete | |
+| M01 | 1 | Delete | No data in field |
+| NPA | 1 | Delete | Duplicates LKR |
+| NPL | 1 | Delete | |
+| NQN | 1 | Move to AQN | |
+| OA1 | 1 | Delete | Duplicates 001 |
+| P01 | 8 | Delete | No data in field |
+| PKR | 13 | Delete | Duplicates LKR |
+| Q01 | 2 | Delete | No data in field |
+| SF= | 2 | Move to 852 | |
+| SID | 2 | Move to bib record | |
+| SML | 1 | Move to 852 | |
+| SNK | 1 | Move to 852 | |
+| SRC | 1 | Move to bib record | |
+| TAG | 1 | Move to 852 | |
+| TEM | 1 | Delete | Appears to be temporary shelfmark; valid 852 already present |
+| TOC | 1 | Delete | |
+| X01 | 2 | Delete | Duplicates 001 |
+| XXX | 1 | Move to 852 | |
