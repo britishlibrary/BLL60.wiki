@@ -1,11 +1,18 @@
 # Recommendations for fields with invalid tags
 
+Fields which are valid for the holdings format, but which are not normally used by the BL are marked with an asterisk ✳️
+
 | Field | Number of records | Recommendation | Notes |
 | ----- | ----------------- | -------------- | ----- |
+| 003 ✳️ | 60 | 007647213 - Move to 008;<br/>Others - Delete | |
 | 006 | 1 | Move to bib record | |
+| 016 ✳️ | 1 | Delete | |
 | 019 | 1 | Delete | |
+| 020 ✳️ | 3 | Move to bib record | |
 | 021 | 13 | Delete | |
 | 029 | 1 | Delete | |
+| 035 ✳️ | 2 | Delete | |
+| 040 ✳️ | 20 | Delete | Should be in bib record, but bib record probably has one which is more up-to-date |
 | 041 | 2 | Move to bib record | |
 | 042 | 17 | Delete | Cannot move to the bib record as we cannot be sure that the authentication code applies to it |
 | 043 | 1 | Move to bib record | |
@@ -25,6 +32,8 @@
 | 264 | 1 | Move to bib record | |
 | 300 | 4 | Move to bib record | |
 | 336 | 1 | Move to bib record | |
+| 337 ✳️ | 2 | Move to bib record if appropriate | |
+| 338 ✳️ | 2 | Move to bib record if appropriate | |
 | 340 | 2 | Delete | Data already present in bib record |
 | 362 | 1 | Move to 866 | |
 | 440 | 1 | Move to bib record | 2 instances in the same record; only one needs to be moved to the bib |
@@ -32,10 +41,13 @@
 | 500 | 15 | 001016646, 002547937 - Move to 562;<br/>010543806 - Delete;<br/>003360183 - Move to 866;<br/>013309807, 015935534, 015980882, 016223356, 016223359, 016304686, 016581045, 016922576, 017687670, 019192591, 019317061 - Move to bib record | |
 | 501 | 3 | Move to bib record | 013567094, 018109055, 018109078 - the last two seem to be a pair, both with shelfmark Arab.B.114 |
 | 504 | 2 | Move to bib record | |
+| 506 ✳️ | 52 | ❓ | Most are of the form ```=506  1\$aCopy at Maps e-media. Available for viewing to non-commercial registered readers in Maps Reading Room only via UK Legal Deposit Viewer.$5Uk``` |
 | 521 | 1 | Move to 562 | |
 | 531 | 1 | Move to 563 | |
 | 536 | 1 | Split between 561 and 563 | |
+| 538 ✳️ | 45 | ❓ | only occur in records with 506;<br/>All are of the form ```=538  \\$aCopy at Maps e-media. GML files converted and made visible, with limited functionality, via customised software interface.$5Uk``` |
 | 540 | 1 | Move to bib record | |
+| 541 ✳️ | 158 | Anything containing "Images Online agreement" - retain (but needs amendments);<br/>Others - move to appropriate 56X or 957 field | Fields to retain are of the form ```541  0\$3Copy at LP.31.b.1174$cImages Online agreement;$aIslamic Arts Museum Malaysia,$d20140514.$5Uk``` but some do not follow the correct pattern of subfields for field 541 and require amendment |
 | 546 | 1 | Move to bib record | |
 | 566 | 1 | Move to 561 | |
 | 580 | 1 | Move to bib record | |
@@ -57,9 +69,11 @@
 | 700 | 4 | Move to bib record | |
 | 830 | 3 | Move to bib record | Check that series title is represented in 490 |
 | 851 | 1 | Move to 852 | |
+| 857 ✳️ | 1 | Move to 957 | |
 | 859 | 1 | Delete | Already present in bib record |
 | 861 | 1 | Move to 561 | |
 | 862 | 2 | Move to 562 | |
+| 880 ✳️ | 3 | 019317061 - Move to bib record;<br/>017768181, 017768203 - combine with 561 | |
 | 886 | 3 | Move to 866 | |
 | 938 | 1 | Delete | Local field from Harrassowitz (publisher) ```=938  \\$aOtto Harrassowitz$bHARR$nhar040152134$c128.35 EUR``` |
 | 945 | 1 | Move to bib record | |
