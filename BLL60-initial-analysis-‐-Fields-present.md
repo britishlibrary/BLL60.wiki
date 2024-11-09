@@ -118,8 +118,8 @@ Fields which are valid for the holdings format, but which are not normally used 
 | 967 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 | 972 | Reproduction Note | Local data field |  | 625284 | 625284 |
 | 979 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
-| 980 :exclamation: | ? Card production identifier ? | Local data field  |  | 593502 | 643527 |
-| 985 :exclamation: | ? Cataloguer's note ? | Local data field  |  | 340 | 356 |
+| 980 | ? Card production identifier ? | Local data field  |  | 593502 | 643527 |
+| 985 | ? Cataloguer's note ? | Local data field  |  | 340 | 356 |
 | 989 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 | 994 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 2 | 2 |
 | 999 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 787 | 787 |
@@ -142,7 +142,7 @@ Fields which are valid for the holdings format, but which are not normally used 
 | B01 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 | BUF :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 4 | 4 |
 | C52 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 12 | 12 |
-| CAT :exclamation: | Cataloguer | Aleph data field |  | 18515671 | 49588262 |
+| CAT | Cataloguer | Aleph data field |  | 18515671 | 49588262 |
 | cat :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 | CCS | CCS-Supplied Identifier | Local data field |  | 824 | 824 |
 | CFI :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
@@ -157,7 +157,7 @@ Fields which are valid for the holdings format, but which are not normally used 
 | EKR :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 3 | 3 |
 | EXP :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 | FIN :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 75 | 82 |
-| FMT :exclamation: | Format | Aleph control field |  | 18515671 | 18515671 |
+| FMT | Format | Aleph control field |  | 18515671 | 18515671 |
 | G01 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 | G61 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 | G62 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
@@ -169,7 +169,7 @@ Fields which are valid for the holdings format, but which are not normally used 
 | L52 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 3 | 3 |
 | LCR :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 | LET :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
-| LKR :exclamation: | Link | Aleph data field |  | 18515667 | 18515667 |
+| LKR | Link | Aleph data field |  | 18515667 | 18515667 |
 | M01 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 | NPA :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 | NPL :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
@@ -185,7 +185,7 @@ Fields which are valid for the holdings format, but which are not normally used 
 | SMS | Shelfmark Sequence number | Local data field | obsolete | 0 | 0 |
 | SNK :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 | SRC :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
-| STA :exclamation: | Status | Aleph data field |  | 90881 | 91042 |
+| STA | Status | Aleph data field |  | 90881 | 91042 |
 | TAG :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 | TEM :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 | TOC :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
@@ -193,6 +193,28 @@ Fields which are valid for the holdings format, but which are not normally used 
 | XXX :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 
 </details>
+
+***
+
+## Fields used in 'standard' BL records
+
+The following fields are expected in _all_ BLL60 records:
+- [Leader](https://www.loc.gov/marc/holdings/hdleader.html)
+- [001](https://www.loc.gov/marc/holdings/hd001.html)
+- [004](https://www.loc.gov/marc/holdings/hd004.html)
+- [005](https://www.loc.gov/marc/holdings/hd005.html)
+- [008](https://www.loc.gov/marc/holdings/hd008.html)
+- FMT
+- LKR
+
+
+One or more of:
+- CAT
+
+
+And at least one of:
+- [852](https://www.loc.gov/marc/holdings/hd852.html)
+- [856](https://www.loc.gov/marc/holdings/hd856.html)
 
 ***
 
