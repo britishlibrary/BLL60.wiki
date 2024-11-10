@@ -41,11 +41,11 @@ Fields which are valid for the holdings format, but which are not normally used 
 | 500 | 15 | 001016646, 002547937 - Move to 562;<br/>010543806 - Delete;<br/>003360183 - Move to 866;<br/>013309807, 015935534, 015980882, 016223356, 016223359, 016304686, 016581045, 016922576, 017687670, 019192591, 019317061 - Move to bib record | |
 | 501 | 3 | Move to bib record | 013567094, 018109055, 018109078 - the last two seem to be a pair, both with shelfmark Arab.B.114 |
 | 504 | 2 | Move to bib record | |
-| 506 ✳️ | 52 | ❓ | Most are of the form ```=506  1\$aCopy at Maps e-media. Available for viewing to non-commercial registered readers in Maps Reading Room only via UK Legal Deposit Viewer.$5Uk``` |
+| 506 ✳️ | 52 | 005238598, 005238606, 015940501, 015944203, 015944217 - Move to 852 $q;<br/>015967633 - Move to 562;<br/>Others - Move to bib record (or delete if appropriate field already exists in bib record) | Most are of the form ```=506  1\$aCopy at Maps e-media. Available for viewing to non-commercial registered readers in Maps Reading Room only via UK Legal Deposit Viewer.$5Uk```;<br/>Actions checked with Matthew Barker by email 2024-11-08;<br/>Item process status of 005238606, 015940501, 015944203, 015944217 may need to be reviewed. |
 | 521 | 1 | Move to 562 | |
 | 531 | 1 | Move to 563 | |
 | 536 | 1 | Split between 561 and 563 | |
-| 538 ✳️ | 45 | ❓ | only occur in records with 506;<br/>All are of the form ```=538  \\$aCopy at Maps e-media. GML files converted and made visible, with limited functionality, via customised software interface.$5Uk``` |
+| 538 ✳️ | 45 | Move to bib record (or delete if appropriate field already exists in bib record) | Only occur in records with 506;<br/>All are of the form ```=538  \\$aCopy at Maps e-media. GML files converted and made visible, with limited functionality, via customised software interface.$5Uk``` |
 | 540 | 1 | Move to bib record | |
 | 541 ✳️ | 158 | Anything containing "Images Online agreement" - retain (but needs amendments);<br/>Others - move to appropriate 56X or 957 field | Fields to retain are of the form ```541  0\$3Copy at LP.31.b.1174$cImages Online agreement;$aIslamic Arts Museum Malaysia,$d20140514.$5Uk``` but some do not follow the correct pattern of subfields for field 541 and require amendment |
 | 546 | 1 | Move to bib record | |
