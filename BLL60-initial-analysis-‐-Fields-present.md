@@ -149,7 +149,7 @@ Fields which are valid for the holdings format, but which are not normally used 
 | CNC | Cancellation Notes | Local data field | obsolete | 337731 | 337734 |
 | CTR | Acquisitions Country Code ID | Local data field |  | 747418 | 747426 |
 | D01 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 7 | 7 |
-| DAT | De-suppression date | Local data field |  | 3810 | 3810 |
+| DAT | De-suppression date | Local control field |  | 3810 | 3810 |
 | E01 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 4 | 4 |
 | E08 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 | E52 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
