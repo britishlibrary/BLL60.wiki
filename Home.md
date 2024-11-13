@@ -16,3 +16,4 @@
 ### Fields and subfields
 
 - [Fields present](https://github.com/britishlibrary/BLL60/wiki/BLL60-initial-analysis-%E2%80%90-Fields-present#fields-present)
+- [Indicators](https://github.com/britishlibrary/BLL60/wiki/BLL60-initial-analysis-%E2%80%90-Indicators)
