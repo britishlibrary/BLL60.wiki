@@ -51,18 +51,20 @@ Blank indicators are denoted #.
 
 There are 2,521 fields across 2,508 records in BLL60 where the indicators differ from those listed above. Data can be downloaded from [Reports/Records with illegal indicators](https://github.com/britishlibrary/BLL60/tree/4c88491a87da7b3b0206fc842d5c3b8e39d6151a/Reports/Records%20with%20illegal%20indicators)
 
-| Field | Number of instances with invalid indicators |
-| ----- | ------------------------------------------- |
-| 562 | 7 |
-| 852 | 1,258 |
-| 854 | 26 |
-| 855 | 5 |
-| 865 | 1 |
-| 957 | 2 |
-| 980 | 2 |
-| 985 | 2 |
-| AQN | 1,210 |
-| SMK | 8 |
+Invalid indicators may suggest that an incorrect field _tag_ has been used.
+
+| Field | Number of instances with invalid indicators | Notes |
+| ----- | ------------------------------------------- | ----- |
+| 562 | 7 | |
+| 852 | 1,258 | |
+| 854 | 26 | ❗ 13 instances of 854 with 1st indicator X being used in a way analogous to 853 X. This does not seem to be defined or documented. <br/>854 ## could be amended to 854 30.
+| 855 | 5 | ❗ 5 instances of 855 with 1st indicator X being used in a way analogous to 853 X. This does not seem to be defined or documented. |
+| 865 | 1 | Field tag should be 866 |
+| 957 | 2 | |
+| 980 | 2 | |
+| 985 | 2 | 015445751 - Field tag should be 958;<br/>016746796 - Field tag should be 562. |
+| AQN | 1,210 | 2nd indicator 0 should be replaced by # |
+| SMK | 8 | |
 
 
 
