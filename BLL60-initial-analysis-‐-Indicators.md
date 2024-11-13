@@ -49,4 +49,22 @@ Blank indicators are denoted #.
 
 </details>
 
-There are 2,521 fields across 2,508 records in BLL60 where the indicators differ from those listed above.
+There are 2,521 fields across 2,508 records in BLL60 where the indicators differ from those listed above. Data can be downloaded from [Reports/Records with illegal indicators](https://github.com/britishlibrary/BLL60/tree/4c88491a87da7b3b0206fc842d5c3b8e39d6151a/Reports/Records%20with%20illegal%20indicators)
+
+| Field | Number of instances with invalid indicators |
+| ----- | ------------------------------------------- |
+| 562 | 7 |
+| 852 | 1,258 |
+| 854 | 26 |
+| 855 | 5 |
+| 865 | 1 |
+| 957 | 2 |
+| 980 | 2 |
+| 985 | 2 |
+| AQN | 1,210 |
+| SMK | 8 |
+
+
+
+
+
