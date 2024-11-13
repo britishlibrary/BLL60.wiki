@@ -101,7 +101,7 @@ Fields which are valid for the holdings format, but which are not normally used 
 | 861 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 | 862 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 2 | 2 |
 | 863 | Enumeration and Chronology - Basic Bibliographic Unit | Data field |  | 200 | 299 |
-| 865 | Enumeration and Chronology - Indexes | Data field |  | 1 | 1 |
+| 865 | Enumeration and Chronology - Indexes |  ✳️ Data field |  | 1 | 1 |
 | 866 | Textual Holdings - Basic Bibliographic Unit | Data field |  | 1268534 | 1268584 |
 | 867 | Textual Holdings - Supplementary Material | Data field |  | 2 | 2 |
 | 868 | Textual Holdings - Indexes | Data field |  | 3 | 3 |
