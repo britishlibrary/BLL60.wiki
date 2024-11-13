@@ -73,6 +73,7 @@ Fields which are valid for the holdings format, but which are not normally used 
 | 859 | 1 | Delete | Already present in bib record |
 | 861 | 1 | Move to 561 | |
 | 862 | 2 | Move to 562 | |
+| 865 ✳️ | 1 | Move to 866 | |
 | 880 ✳️ | 3 | 019317061 - Move to bib record;<br/>017768181, 017768203 - combine with 561 | |
 | 886 | 3 | Move to 866 | |
 | 938 | 1 | Delete | Local field from Harrassowitz (publisher) ```=938  \\$aOtto Harrassowitz$bHARR$nhar040152134$c128.35 EUR``` |
