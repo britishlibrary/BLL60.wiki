@@ -72,6 +72,7 @@ Fields which are valid for the holdings format, but which are not normally used 
 | 700 | 4 | Move to bib record | |
 | 830 | 3 | Move to bib record | Check that series title is represented in 490 |
 | 851 | 1 | Move to 852 | |
+| 854 ✳️ | 26 | All _except_ 007122420, 009461728, 015600596, 015606468, 016106344 - Move to 853 | |
 | 855 ✳️ | 8 | 005190157, 013477257 - Move to 852;<br/>Others - Move to 853 | |
 | 857 ✳️ | 1 | Move to 957 | |
 | 859 | 1 | Delete | Already present in bib record |
