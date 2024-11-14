@@ -7,14 +7,14 @@
 
 ### Validity
 
-- [Invalid records](https://github.com/britishlibrary/BLL60/wiki/BLL60-initial-analysis-%E2%80%90-Invalid-records)
+- [Invalid records](https://github.com/britishlibrary/BLL60/wiki/Invalid-records)
 
 ### Linkage
 
-- [Linkage from holdings to bibliographic records](https://github.com/britishlibrary/BLL60/wiki/BLL60-initial-analysis-%E2%80%90-Linkage)
+- [Linkage from holdings to bibliographic records](https://github.com/britishlibrary/BLL60/wiki/Linkage)
 
 ### Fields and subfields
 
-- [Fields present](https://github.com/britishlibrary/BLL60/wiki/BLL60-initial-analysis-%E2%80%90-Fields-present#fields-present)
-- [Indicators](https://github.com/britishlibrary/BLL60/wiki/BLL60-initial-analysis-%E2%80%90-Indicators)
-- [Data in the wrong field](https://github.com/britishlibrary/BLL60/wiki/BLL60-initial-analysis-%E2%80%90-Data-in-the-wrong-field)
+- [Fields present](https://github.com/britishlibrary/BLL60/wiki/Fields-present)
+- [Indicators](https://github.com/britishlibrary/BLL60/wiki/Indicators)
+- [Data in the wrong field](https://github.com/britishlibrary/BLL60/wiki/Data-in-the-wrong-field)
