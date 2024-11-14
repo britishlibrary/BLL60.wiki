@@ -1,5 +1,8 @@
 # Recommendations for fields with invalid tags
 
+> [!WARNING]  
+> Analysis is based on a copy of BLL60 dating to March 2023, so may be out of date
+
 Fields which are valid for the holdings format, but which are not normally used by the BL are marked with an asterisk ✳️
 
 | Field | Number of records | Recommendation | Notes |
