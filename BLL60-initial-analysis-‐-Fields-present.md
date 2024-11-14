@@ -1,9 +1,7 @@
-# BLL60 initial analysis
+# Fields present
 
 > [!WARNING]  
 > Analysis is based on a copy of BLL60 dating to March 2023, so may be out of date
-
-## Fields present
 
 The table below lists all fields found in BLL60, along with:
 * The number of records in which the field is found
