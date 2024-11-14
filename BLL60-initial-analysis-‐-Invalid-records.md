@@ -1,9 +1,7 @@
-# BLL60 initial analysis
+# Invalid records
 
 > [!WARNING]  
 > Analysis is based on a copy of BLL60 dating to March 2023, so may be out of date
-
-## Invalid records
 
 A list of record IDs can be downloaded from [Reports/BLL60_Invalid-records.txt](https://github.com/britishlibrary/BLL60/blob/32fabd3797951b63ef75930081c8c7c981d1927d/Reports/BLL60_Invalid-records.txt).
 
