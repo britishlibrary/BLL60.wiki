@@ -60,8 +60,8 @@ Invalid indicators may suggest that an incorrect field _tag_ has been used.
 | ----- | ------------------------------------------- | ----- |
 | 562 | 7 | 1st indicator 1 should be replaced by # |
 | 852 | 1,258 | |
-| 854 | 26 | ❗ 13 instances of 854 with 1st indicator X being used in a way analogous to 853 X. This does not seem to be defined or documented. <br/>854 ## could be amended to 854 30.
-| 855 | 5 | ❗ 5 instances of 855 with 1st indicator X being used in a way analogous to 853 X. This does not seem to be defined or documented. |
+| 854 | 26 | ❗ 13 instances of 854 with 1st indicator X being used in a way analogous to 853 X. This does not seem to be defined or documented. <br/>854 ## could be amended to 854 30<br/>Data should probably be moved to 853.
+| 855 | 5 | ❗ 5 instances of 855 with 1st indicator X being used in a way analogous to 853 X. This does not seem to be defined or documented.<br/>Data should probably be moved to 853. |
 | 865 | 1 | Field tag should be 866 |
 | 957 | 2 | |
 | 980 | 2 | |
