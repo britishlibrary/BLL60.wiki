@@ -1,5 +1,8 @@
 # BLL60 initial analysis
 
+> [!WARNING]  
+> Analysis is based on a copy of BLL60 dating to March 2023, so may be out of date
+
 ## Indicators
 
 The table below lists the possible values for valid indicators for fields expected to be found in BLL60.
