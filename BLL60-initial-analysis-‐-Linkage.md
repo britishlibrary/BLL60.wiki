@@ -1,9 +1,7 @@
-# BLL60 initial analysis
+# Linkage
 
 > [!WARNING]  
 > Analysis is based on a copy of BLL60 dating to March 2023, so may be out of date
-
-## Linkage
 
 This page lists records where there are problems with the linkage between holdings and bibliographic records.
 
