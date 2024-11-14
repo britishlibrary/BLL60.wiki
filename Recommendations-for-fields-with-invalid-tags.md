@@ -72,11 +72,15 @@ Fields which are valid for the holdings format, but which are not normally used 
 | 700 | 4 | Move to bib record | |
 | 830 | 3 | Move to bib record | Check that series title is represented in 490 |
 | 851 | 1 | Move to 852 | |
+| 855 ✳️ | 8 | 005190157, 013477257 - Move to 852;<br/>Others - Move to 853 | |
 | 857 ✳️ | 1 | Move to 957 | |
 | 859 | 1 | Delete | Already present in bib record |
 | 861 | 1 | Move to 561 | |
 | 862 | 2 | Move to 562 | |
 | 865 ✳️ | 1 | Move to 866 | |
+| 867 ✳️ | 2 | Move to 866 | |
+| 868 ✳️ | 3 | Move to 866 | |
+| 876 ✳️ | 13 | 019753648, 019756482 - Notes "Please prefix shelfmark with 74." could be moved to 985;<br/>005238415 - Move to 852 $q;<br/>Others - move to 561 | |
 | 880 ✳️ | 3 | 019317061 - Move to bib record;<br/>017768181, 017768203 - combine with 561 | |
 | 886 | 3 | Move to 866 | |
 | 938 | 1 | Delete | Local field from Harrassowitz (publisher) ```=938  \\$aOtto Harrassowitz$bHARR$nhar040152134$c128.35 EUR``` |
