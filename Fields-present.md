@@ -221,7 +221,7 @@ And at least one of:
 
 ## Count of of invalid and obsolete field tags
 
-The table below lists the number of records, and the number of fields, containing invalid or obsolete fields field tags, broken down into the 18 files which make up the BLL01 export.
+The table below lists the number of records, and the number of fields, containing invalid or obsolete fields field tags, broken down into the 18 files which make up the BLL60 export.
 
 See [recommendations](https://github.com/britishlibrary/BLL60/wiki/Recommendations-for-fields-with-invalid-tags) page for suggested actions.
 
