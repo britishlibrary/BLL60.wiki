@@ -5,6 +5,10 @@
 
 ## 985
 
+<details>
+
+<summary><i>(click to expand)</i></summary>
+
 The table below lists data in field 985 which should be moved to another field.
 
 | Correct field | Number of records | Record IDs |
@@ -22,3 +26,15 @@ Field 985 should be deleted from the records with the following system numbers:
 002205231, 005076809, 009999999, 010630788, 011140923, 011718992, 011747295, 013218102, 013225420, 013300130, 013309807, 013561304, 015038375, 015935170, 016002414, 016072113, 016089738, 016146285, 016294228, 016311408, 016325722, 016536121, 016536124, 016591153, 016875616, 016922356, 017108056, 017201909, 017223999, 017541661, 017759786, 017769294, 018257131, 018578666, 018579681, 018622072, 019611687, 019663335, 019918731
 
 This leaves 10 instances of field 985 within BLL60.
+- 009451131: ```=985  \\$aNo longer required DSC```
+- 010551109: ```=985  \\$aRecord merged by SUNCAT team```
+- 013061451: ```=985  \\$aTp is different from h.471.bb.(1.)```
+- 013100213: ```=985  \\$aMs. annotations presumed to be autograph because ed. obtained direct from the composer.```
+- 013235440: ```=985  \\$aDonation ca.2000?```
+- 013495226: ```=985  \\$aDealer (Schneider, cat. 405, p74) says that this score was used by Friedberg at the first performance in England, 13 July 1934, and that the pencil translation here is from that of G. Dunn.```
+- 016717708: ```=985  \\$aOIA 072.1 (1986 only) de-accessioned, whole set held at HUR 072.1```
+- 017250341: ```=985  \\$aPLEASE RETAIN THE COVER.```
+- 019753648: ```=985  \\$xPlease prefix shelfmark with 74.```
+- 019756482: ```=985  \\$xPlease prefix shelfmark with 74.```
+
+</details>
