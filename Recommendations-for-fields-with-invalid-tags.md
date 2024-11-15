@@ -90,6 +90,7 @@ Fields which are valid for the holdings format, but which are not normally used 
 | 956 | 5 | 018434082, 019066487, 019656729 - Move to 562;<br/>013271416, 013287061 - Move to 957 | |
 | 967 | 1 | Move to 957 | |
 | 979 | 1 | Delete | |
+| 985 | 340 | 39 of these should be deleted | 39 instances of field 985 clearly relate to bib records. However it is not possible to tell whether the relevant bib record is (a) the one to which the holdings record is linked; or (b) the bib record with the same system number as the holdings record, therefore the safest option is to delete the fields. |
 | 989 | 1 | Move to 980 | |
 | 994 | 2 | Delete | OCLC local field presumably imported in error |
 | 999 | 787 | Delete | All fields empty, of the form ```=999  \\``` |
