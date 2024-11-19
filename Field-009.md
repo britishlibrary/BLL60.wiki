@@ -19,6 +19,8 @@ There are 406,127 instances of field 009 across 406,122 records in BLL60. Of the
 
 It may therefore make sense to delete field 009.
 
+A list of record IDs and field 009 is available to download from [Reports/Lists of fields/009.txt](https://github.com/britishlibrary/BLL60/blob/main/Reports/Lists%20of%20fields/009.txt)
+
 | Field value | Number of instances | Could be interpreted as valid? |
 | ----------- | ------------------- | ------------------------------ |
 | ```=009  \|\|\|``` | 4 | |
