@@ -15,7 +15,7 @@ Character positions are defined as follows:
 - **05** loan only title flag: 0 or 1
 - **06** undefined: |
 
-There are 406,127 instances of field 009 across 406122 records in BLL60. Of these, NONE contain data which is valid according to the definition above, and only 56,786 i.e. **14%** contain data which could be interpreted as valid but truncated (e.g. only character positions 00-04 populated).
+There are 406,127 instances of field 009 across 406,122 records in BLL60. Of these, NONE contain data which is valid according to the definition above, and only 56,786 i.e. **14%** contain data which could be interpreted as valid but truncated (e.g. only character positions 00-04 populated).
 
 It may therefore make sense to delete field 009.
 
