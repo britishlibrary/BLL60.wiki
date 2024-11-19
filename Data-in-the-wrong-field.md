@@ -3,6 +3,21 @@
 > [!WARNING]  
 > Analysis is based on a copy of BLL60 dating to March 2023, so may be out of date
 
+## 007
+
+<details>
+
+<summary><i>(click to expand)</i></summary>
+
+The table below lists data in field 007 which should be moved to another field.
+
+| Correct field | Number of records | Record IDs |
+| ----- | ----------------- | ---------- |
+| 005 | 1 | 014790236 |
+| 008 | 4 | 015939503, 016076249, 016224435, 016744494 |
+
+</details>
+
 ## 985
 
 <details>
