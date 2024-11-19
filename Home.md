@@ -18,6 +18,7 @@
 - [Fields present](https://github.com/britishlibrary/BLL60/wiki/Fields-present)
 - [Indicators](https://github.com/britishlibrary/BLL60/wiki/Indicators)
 - [Data in the wrong field](https://github.com/britishlibrary/BLL60/wiki/Data-in-the-wrong-field)
+- [Field contents](https://github.com/britishlibrary/BLL60/wiki/Field-contents)
 
 ### Other recommendations
 
