@@ -57,5 +57,9 @@
 | ```=CTR  \\$a002$bCANADA``` | ```=CTR  \\$a009$bCANADA``` | 1 | 012956819 |
 | ```=CTR  \\$a002$bGERMANY``` | ```=CTR  \\$a020$bGERMANY``` | 1 | 012945820 |
 | ```=CTR  \\$a0020$bGERMANY``` | ```=CTR  \\$a020$bGERMANY``` | 1 | 012991266 |
+| ```=CTR  \\$a0021$bUNITED KINGDOM``` | ```=CTR  \\$a021$bUNITED KINGDOM``` | 1 | 012912739 |
+| ```=CTR  \\$a0029$bJAPAN``` | ```=CTR  \\$a029$bJAPAN``` | 1 | 012977190 |
+| ```=CTR  \\$a003$bAustralia``` | ```=CTR  \\$a003$bAUSTRALIA``` | 2 | 012930132, 012973109 |
+| ```=CTR  \\$a003$bAUSTRALIA$tDSS01$u003``` | ```=CTR  \\$a003$bAUSTRALIA$tDSS01$u001``` | 1 | 010031206 |
 
 </details>
