@@ -54,5 +54,8 @@
 | ```=CTR  \\$a002$bARGINTINA``` | ```=CTR  \\$a002$bARGENTINA``` | 2 | 012995160, 012995289 |
 | ```=CTR  \\$a002$bARGRENTINA``` | ```=CTR  \\$a002$bARGENTINA``` | 1 | 012994829 |
 | ```=CTR  \\$a002$bAUSTRALIA``` | ```=CTR  \\$a003$bAUSTRALIA``` | 2 | 013180323, 013232776 |
+| ```=CTR  \\$a002$bCANADA``` | ```=CTR  \\$a009$bCANADA``` | 1 | 012956819 |
+| ```=CTR  \\$a002$bGERMANY``` | ```=CTR  \\$a020$bGERMANY``` | 1 | 012945820 |
+| ```=CTR  \\$a0020$bGERMANY``` | ```=CTR  \\$a020$bGERMANY``` | 1 | 012991266 |
 
 </details>
