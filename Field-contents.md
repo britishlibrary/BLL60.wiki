@@ -42,5 +42,17 @@
 | ```=CTR  \\$a000$bUNITED ARAB EMIRATES``` | ```=CTR  \\$a095$bUNITED ARAB EMIRATES``` | 1 | 012938854 |
 | ```=CTR  \\$a000$bUNKNOWN``` | ```=CTR  \\$a000$bUNDEFINED``` | 2 | 012970883, 012972720 |
 | ```=CTR  \\$a000$bYEMEN``` | ```=CTR  \\$a202$bYEMEN``` | 2 | 008135754, 008135833 |
+| ```=CTR  \\$a000$tDSS01``` | ```=CTR  \\$a000$bUNDEFINED$tDSS01$u001``` | 1 | 011701249 |
+| ```=CTR  \\$a0019$bFRANCE``` | ```=CTR  \\$a019$bFRANCE``` | 1 | 008240746 |
+| ```=CTR  \\$a002$bA2pENTINA``` | ```=CTR  \\$a002$bARGENTINA``` | 2 | 012945859, 013004356 |
+| ```=CTR  \\$a002$bA2RGENTINA``` | ```=CTR  \\$a002$bARGENTINA``` | 1 | 012971528 |
+| ```=CTR  \\$a002$bAFRICA``` | :question: | 1 | 013152932 |
+| ```=CTR  \\$a002$bARGENTIANA``` | ```=CTR  \\$a002$bARGENTINA``` | 1 | 012994345 |
+| ```=CTR  \\$a002$bArgentina``` | ```=CTR  \\$a002$bARGENTINA``` | 1 | 009029677 |
+| ```=CTR  \\$a002$bARGENTINA.``` | ```=CTR  \\$a002$bARGENTINA``` | 1 | 012910613 |
+| ```=CTR  \\$a002$bARGERNTINA``` | ```=CTR  \\$a002$bARGENTINA``` | 1 | 012995211 |
+| ```=CTR  \\$a002$bARGINTINA``` | ```=CTR  \\$a002$bARGENTINA``` | 2 | 012995160, 012995289 |
+| ```=CTR  \\$a002$bARGRENTINA``` | ```=CTR  \\$a002$bARGENTINA``` | 1 | 012994829 |
+| ```=CTR  \\$a002$bAUSTRALIA``` | ```=CTR  \\$a003$bAUSTRALIA``` | 2 | 013180323, 013232776 |
 
 </details>
