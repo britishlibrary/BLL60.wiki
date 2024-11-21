@@ -61,5 +61,25 @@
 | ```=CTR  \\$a0029$bJAPAN``` | ```=CTR  \\$a029$bJAPAN``` | 1 | 012977190 |
 | ```=CTR  \\$a003$bAustralia``` | ```=CTR  \\$a003$bAUSTRALIA``` | 2 | 012930132, 012973109 |
 | ```=CTR  \\$a003$bAUSTRALIA$tDSS01$u003``` | ```=CTR  \\$a003$bAUSTRALIA$tDSS01$u001``` | 1 | 010031206 |
+| ```=CTR  \\$a003$bBELGIUM``` | ```=CTR  \\$a005$bBELGIUM``` | 1 | 013368181 |
+| ```=CTR  \\$a003$bGERMANY``` | ```=CTR  \\$a020$bGERMANY``` | 1 | 012990475 |
+| ```=CTR  \\$a003$bLuxembourg``` | ```=CTR  \\$a033$bLUXEMBOURG``` | 1 | 013337272 |
+| ```=CTR  \\$a004$bA2pTRIA``` | ```=CTR  \\$a004$bAUSTRIA``` | 1 | 012957077 |
+| ```=CTR  \\$a004$bAUSTRALIA``` | ```=CTR  \\$a003$bAUSTRALIA``` | 2 | 008239367, 008741124 |
+| ```=CTR  \\$a004$bAUSTRIA$tDSS02``` | ```=CTR  \\$a004$bAUSTRIA$tDSS02$u001``` | 2 | 009466654, 019432114 |
+| ```=CTR  \\$a004$bBELGIUM``` | ```=CTR  \\$a005$bBELGIUM``` | 2 | 012948033, 012950735 |
+| ```=CTR  \\$a004$bBULGARIA``` | ```=CTR  \\$a007$bBULGARIA``` | 1 | 012957518 |
+| ```=CTR  \\$a004$bGERMANY``` | ```=CTR  \\$a020$bGERMANY``` | 1 | 008448151 |
+| ```=CTR  \\$a004$bSPAIN``` | ```=CTR  \\$a045$bSPAIN``` | 1 | 008447911 |
+| ```=CTR  \\$a004$bWIEN``` | ```=CTR  \\$a004$bAUSTRIA``` | 1 | 012918728 |
+| ```=CTR  \\$a004$u001``` | :question: DELETE ? | 1 | 011746293 |
+| ```=CTR  \\$a0046$bSWEDEN``` | ```=CTR  \\$a046$bSWEDEN``` | 1 | 013304681 |
+| ```=CTR  \\$a005$bB2LGIUM``` | ```=CTR  \\$a005$bBELGIUM``` | 1 | 012952747 |
+| ```=CTR  \\$a005$bBEGLIUM``` | ```=CTR  \\$a005$bBELGIUM``` | 1 | 013193262 |
+| ```=CTR  \\$a005$bBelgium``` | ```=CTR  \\$a005$bBELGIUM``` | 5 | 012918375, 012989042, 013006830, 013604568, 019342765 |
+| ```=CTR  \\$a005$bBELGIUM$u001``` | ```=CTR  \\$a005$bBELGIUM``` | 1 | 011094329 |
+| ```=CTR  \\$a005$bBELGUIM``` | ```=CTR  \\$a005$bBELGIUM``` | 3 | 008240300, 012907763, 012938763 |
+| ```=CTR  \\$a005$bBLEGIUM``` | ```=CTR  \\$a005$bBELGIUM``` | 1 | 008726917 |
+| ```=CTR  \\$a005$bLeuven``` | ```=CTR  \\$a005$bBELGIUM``` | 1 | 015873290 |
 
 </details>
