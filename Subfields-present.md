@@ -24,7 +24,7 @@ For fields that are intentionally present in holdings records, the table below l
 | 845 |  | 23568 abcdfgqu | 25 afu | |
 | 852 |  | 23689 abcdefghijklmnpqstuxz | 23689 abcfghijklmnopqstxz | o |
 | 853 |  | 23689 abcdefghijklmnoptuvwxyz | 389 abcgijkuvwxy | |
-| 854 |  | 2368 abcdefghijklmnoptuvwxyz | 39 abijuvw | 9  |
+| 854 |  | 2368 abcdefghijklmnoptuvwxyz | 39 abijuvw | 9 |
 | 856 |  | 23678 acdfghlmnopqrstuvwxyz | 3 auxy | |
 | 863 |  | 68 abcdefghijklmnopqstvwxz | abijpqx | |
 | 866 |  | 268 axz | $8 axz | $ |
@@ -45,3 +45,50 @@ For fields that are intentionally present in holdings records, the table below l
 | STA |  | ab | ab | |
 
 </details>
+
+***
+
+## Illegal subfield codes
+
+The table below lists all *illegal* subfield codes found in BLL60, along with:
+* The number of records in which the subfield code is found
+* The total number of instances of the subfield code
+
+Only valid fields are considered. Subfield codes present within fields with invalid field tags are not listed.
+
+<details>
+
+<summary><b>Table of subfield codes</b> <i>(click to expand)</i></summary>
+
+| Field | Subfield | Number of records | Number of subfields |
+| ----- | -------- | ----------------- | ------------------- |
+| 541 | 2 | 6 | 1 |
+| 561 | b | 5 | 1 |
+| 562 | z | 6 | 1 |
+| 589 | t | | |
+| 589 | u | | |
+| 852 | o | | |
+| 854 | 9 | | |
+| 866 | $ | | |
+| 957 | c | | |
+| 957 | g | | |
+| 958 | 8 | | |
+| 985 | 3 | | |
+| 985 | 5 | | |
+| 985 | b | | |
+| 985 | c | | |
+| 985 | d | | |
+| 985 | j | | |
+| 985 | q | | |
+| AQN | t | | |
+| AQN | u | | |
+| AQN | x | | |
+| CNC | t | | |
+| CNC | u | | |
+| CTR | t | | |
+| CTR | u | | |
+| LKR | $ | | |
+
+</details>
+
+***
