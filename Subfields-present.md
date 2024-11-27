@@ -85,13 +85,13 @@ The table below suggests that the following subfields have been locally defined,
 | 957 | c | 8 | 8 |
 | 957 | g | 1 | 1 |
 | 958 | 8 | 251047 | 251369 |
-| 985 | 3 | 7 | 9 |
-| 985 | 5 | 16 | 25 |
-| 985 | b | 1 | 1 |
-| 985 | c | 3 | 3 |
-| 985 | d | 1 | 1 |
-| 985 | j | 1 | 1 |
-| 985 | q | 1 | 1 |
+| 985 | 3 | 7 | 9 | These are all instances of data being in the wrong field |
+| 985 | 5 | 16 | 25 | These are all instances of data being in the wrong field |
+| 985 | b | 1 | 1 | These are all instances of data being in the wrong field |
+| 985 | c | 3 | 3 | These are all instances of data being in the wrong field |
+| 985 | d | 1 | 1 | These are all instances of data being in the wrong field |
+| 985 | j | 1 | 1 | These are all instances of data being in the wrong field |
+| 985 | q | 1 | 1 || These are all instances of data being in the wrong field |
 | AQN | t | 127247 | 127249 |
 | AQN | u | 127515 | 127517 |
 | AQN | x | 2 | 2 |
