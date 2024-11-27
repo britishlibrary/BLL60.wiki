@@ -72,15 +72,15 @@ The table below suggests that the following subfields have been locally defined,
 
 <summary><b>Table of subfield codes</b> <i>(click to expand)</i></summary>
 
-| Field | Subfield | Number of records | Number of subfields |
-| ----- | -------- | ----------------- | ------------------- |
-| 541 | 2 | 1 | 1 |
-| 561 | b | 1 | 1 |
-| 562 | z | 1 | 1 |
-| 589 | t | 26488 | 26489 |
-| 589 | u | 26498 | 26499 |
-| 852 | o | 384984 | 384984 |
-| 854 | 9 | 12 | 12 |
+| Field | Subfield | Number of records | Number of subfields | Notes |
+| ----- | -------- | ----------------- | ------------------- | ----- |
+| 541 | 2 | 1 | 1 | |
+| 561 | b | 1 | 1 | |
+| 562 | z | 1 | 1 | |
+| 589 | t | 26488 | 26489 | |
+| 589 | u | 26498 | 26499 | |
+| 852 | o | 384984 | 384984 | |
+| 854 | 9 | 12 | 12 | Only an issue in records 007122420, 009461728, 015600596, 015606468, 016106344, as other fields should be moved to 853. Subfield $9 should probably be defined for field 854. |
 | 866 | $ | 1 | 1 |
 | 957 | c | 8 | 8 |
 | 957 | g | 1 | 1 |
