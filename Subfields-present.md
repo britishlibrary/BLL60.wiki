@@ -91,7 +91,7 @@ The table below suggests that the following subfields have been locally defined,
 | 985 | c | 3 | 3 | These are all instances of data being in the wrong field |
 | 985 | d | 1 | 1 | These are all instances of data being in the wrong field |
 | 985 | j | 1 | 1 | These are all instances of data being in the wrong field |
-| 985 | q | 1 | 1 || These are all instances of data being in the wrong field |
+| 985 | q | 1 | 1 | These are all instances of data being in the wrong field |
 | AQN | t | 127247 | 127249 |
 | AQN | u | 127515 | 127517 |
 | AQN | x | 2 | 2 |
