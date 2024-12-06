@@ -93,14 +93,14 @@ Fields which are valid for the holdings format, but which are not normally used 
 | 985 | 340 | 39 of these should be deleted | 39 instances of field 985 clearly relate to bib records. However it is not possible to tell whether the relevant bib record is (a) the one to which the holdings record is linked; or (b) the bib record with the same system number as the holdings record, therefore the safest option is to delete the fields. |
 | 989 | 1 | Move to 980 | |
 | 994 | 2 | Delete | OCLC local field presumably imported in error |
-| 999 | 787 | Delete | All fields empty, of the form ```=999  \\``` |
-| `01 | 1 | Delete | No data in field |
-| 00E | 2 | Delete | No data in field |
+| 999 | 787 | ❓  | Contains a system number |
+| `01 | 1 | Delete | |
+| 00E | 2 | Delete | |
 | 0O8 | 1 | Delete | |
 | 85Y | 1 | Move to 852 | |
 | 8SM | 1 | Delete | |
 | A01 | 1 | Delete | |
-| A05 | 7 | Delete | No data in field |
+| A05 | 7 | Delete | |
 | A52 | 7 | Move to 852 | |
 | ACN | 1 | Move to AQN | |
 | AKR | 1 | Delete | |
