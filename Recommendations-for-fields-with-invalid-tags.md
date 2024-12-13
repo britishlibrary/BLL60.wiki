@@ -4,30 +4,31 @@
 > Analysis is based on a copy of BLL60 dating to March 2023, so may be out of date
 
 Fields which are valid for the holdings format, but which are not normally used by the BL are marked with an asterisk ✳️
+Rows marked 🆗 have been fixed
 
-| Field | Number of records | Recommendation | Notes |
-| ----- | ----------------- | -------------- | ----- |
+| Field | Number of records | Recommendation | Notes | Action notes |
+| ----- | ----------------- | -------------- | ----- | ------------ |
 | 003 ✳️ | 60 | 007647213 - Move to 008;<br/>Others - Delete | |
 | 006 | 1 | Move to bib record | |
-| 016 ✳️ | 1 | Delete | |
-| 019 | 1 | Delete | |
+| 016 ✳️ 🆗 | 1 | Delete | | WR 2412-0356 |
+| 019 🆗 | 1 | Delete | | WR 2412-0356 |
 | 020 ✳️ | 3 | Move to bib record | |
-| 021 | 13 | Delete | |
-| 029 | 1 | Delete | |
-| 035 ✳️ | 2 | Delete | |
-| 040 ✳️ | 20 | Delete | Should be in bib record, but bib record probably has one which is more up-to-date |
+| 021 🆗 | 13 | Delete | | WR 2412-0356 |
+| 029 🆗 | 1 | Delete | | WR 2412-0356 |
+| 035 ✳️ 🆗 | 2 | Delete | | WR 2412-0356 |
+| 040 ✳️ 🆗 | 20 | Delete | Should be in bib record, but bib record probably has one which is more up-to-date | WR 2412-0356 |
 | 041 | 2 | Move to bib record | |
-| 042 | 17 | Delete | Cannot move to the bib record as we cannot be sure that the authentication code applies to it |
+| 042 🆗 | 17 | Delete | Cannot move to the bib record as we cannot be sure that the authentication code applies to it | WR 2412-0356 |
 | 043 | 1 | Move to bib record | |
 | 050 | 1 | Move to bib record | |
 | 052 | 2 | 005223343 - Move to 082 in bib record;<br/>005637462 - Delete (duplicates 852)| |
 | 56  | 1 | Move to 562 | |
 | 057 | 1 | Move to 957 | |
-| 072 | 1 | Delete | |
+| 072 🆗 | 1 | Delete | | WR 2412-0356 |
 | 86  | 1 | Move to 866 | Note about microfilm; field 833 may be more appropriate, but BL policy seems to be to use 866 |
 | 100 | 1 | Move to bib record | |
-| 101 | 1 | Delete | Duplicates 001 |
-| 200 | 1 | Delete | |
+| 101 🆗 | 1 | Delete | Duplicates 001 | WR 2412-0356 |
+| 200 🆗 | 1 | Delete | | WR 2412-0356 |
 | 240 | 1 | Move to bib record | |
 | 245 | 5 | 003013574, 003064091 -  Move to 866;<br/>013309807, 016312055, 019317061 - Move to bib record | |
 | 246 | 1 | Move to bib record | |
@@ -37,7 +38,7 @@ Fields which are valid for the holdings format, but which are not normally used 
 | 336 | 1 | Move to bib record | |
 | 337 ✳️ | 2 | Move to bib record if appropriate | |
 | 338 ✳️ | 2 | Move to bib record if appropriate | |
-| 340 | 2 | Delete | Data already present in bib record |
+| 340 🆗 | 2 | Delete | Data already present in bib record | WR 2412-0356 |
 | 362 | 1 | Move to 866 | |
 | 440 | 1 | Move to bib record | 2 instances in the same record; only one needs to be moved to the bib |
 | 490 | 1 | Move to bib record | |
@@ -67,7 +68,7 @@ Fields which are valid for the holdings format, but which are not normally used 
 | 652 | 7 | Move to 562 | |
 | 653 | 1 | Move to 563 | |
 | 655 | 1 | Move to bib record | |
-| 690 | 11 | Delete | Already present in bib record |
+| 690 🆗 | 11 | Delete | Already present in bib record | WR 2412-0356 |
 | 695 | 1 | ❓ | Do not recognise ```=695  \\$aNCL/SM/939 *1533*``` |
 | 700 | 4 | Move to bib record | |
 | 830 | 3 | Move to bib record | Check that series title is represented in 490 |
@@ -75,7 +76,7 @@ Fields which are valid for the holdings format, but which are not normally used 
 | 854 ✳️ | 26 | All _except_ 007122420, 009461728, 015600596, 015606468, 016106344 - Move to 853 | |
 | 855 ✳️ | 8 | 005190157, 013477257 - Move to 852;<br/>Others - Move to 853 | |
 | 857 ✳️ | 1 | Move to 957 | |
-| 859 | 1 | Delete | Already present in bib record |
+| 859 🆗 | 1 | Delete | Already present in bib record | WR 2412-0356 |
 | 861 | 1 | Move to 561 | |
 | 862 | 2 | Move to 562 | |
 | 865 ✳️ | 1 | Move to 866 | |
@@ -84,66 +85,66 @@ Fields which are valid for the holdings format, but which are not normally used 
 | 876 ✳️ | 13 | 019753648, 019756482 - Notes "Please prefix shelfmark with 74." could be moved to 985;<br/>005238415 - Move to 852 $q;<br/>Others - move to 561 | |
 | 880 ✳️ | 3 | 019317061 - Move to bib record;<br/>017768181, 017768203 - combine with 561 | |
 | 886 | 3 | Move to 866 | |
-| 938 | 1 | Delete | Local field from Harrassowitz (publisher) ```=938  \\$aOtto Harrassowitz$bHARR$nhar040152134$c128.35 EUR``` |
+| 938 🆗 | 1 | Delete | Local field from Harrassowitz (publisher) ```=938  \\$aOtto Harrassowitz$bHARR$nhar040152134$c128.35 EUR``` | WR 2412-0356 |
 | 945 | 1 | Move to bib record | |
-| 948 | 3 | Delete | OCLC local field presumably imported in error |
+| 948 🆗 | 3 | Delete | OCLC local field presumably imported in error | WR 2412-0356 |
 | 956 | 5 | 018434082, 019066487, 019656729 - Move to 562;<br/>013271416, 013287061 - Move to 957 | |
 | 967 | 1 | Move to 957 | |
-| 979 | 1 | Delete | |
+| 979 🆗 | 1 | Delete | | WR 2412-0356 |
 | 985 | 340 | 39 of these should be deleted | 39 instances of field 985 clearly relate to bib records. However it is not possible to tell whether the relevant bib record is (a) the one to which the holdings record is linked; or (b) the bib record with the same system number as the holdings record, therefore the safest option is to delete the fields. |
 | 989 | 1 | Move to 980 | |
-| 994 | 2 | Delete | OCLC local field presumably imported in error |
+| 994 🆗 | 2 | Delete | OCLC local field presumably imported in error | WR 2412-0356 |
 | 999 | 787 | ❓  | Contains a system number |
-| `01 | 1 | Delete | |
-| 00E | 2 | Delete | |
-| 0O8 | 1 | Delete | |
+| `01 🆗 | 1 | Delete | | WR 2412-0356 |
+| 00E 🆗 | 2 | Delete | | WR 2412-0356 |
+| 0O8 🆗 | 1 | Delete | | WR 2412-0356 |
 | 85Y | 1 | Move to 852 | |
-| 8SM | 1 | Delete | |
-| A01 | 1 | Delete | |
-| A05 | 7 | Delete | |
+| 8SM 🆗 | 1 | Delete | | WR 2412-0356 |
+| A01 🆗 | 1 | Delete | | WR 2412-0356 |
+| A05 🆗 | 7 | Delete | | WR 2412-0356 |
 | A52 | 7 | Move to 852 | |
 | ACN | 1 | Move to AQN | |
-| AKR | 1 | Delete | |
-| AT  | 1 | Delete | |
-| B01 | 1 | Delete | |
-| BUF | 4 | Delete | Looks more like a FIN field than a BUF field |
+| AKR 🆗 | 1 | Delete | | WR 2412-0356 |
+| AT  🆗 | 1 | Delete | | WR 2412-0356 |
+| B01 🆗 | 1 | Delete | | WR 2412-0356 |
+| BUF 🆗 | 4 | Delete | Looks more like a FIN field than a BUF field | WR 2412-0356 |
 | C52 | 12 | Move to or merge with 852 | |
-| cat | 1 | Delete | |
-| CFI | 1 | Delete | Cannot be sure that it would be appropriate in bib record |
-| D01 | 7 | Delete | |
-| E01 | 4 | Delete | |
-| E08 | 1 | Delete | |
-| E52 | 1 | Delete | |
-| EC  | 1 | Delete | |
-| EKR | 3 | Delete | Duplicates LKR |
+| cat 🆗 | 1 | Delete | | WR 2412-0356 |
+| CFI 🆗 | 1 | Delete | Cannot be sure that it would be appropriate in bib record | WR 2412-0356 |
+| D01 🆗 | 7 | Delete | | WR 2412-0356 |
+| E01 🆗 | 4 | Delete | | WR 2412-0356 |
+| E08 🆗 | 1 | Delete | | WR 2412-0356 |
+| E52 🆗 | 1 | Delete | | WR 2412-0356 |
+| EC  🆗 | 1 | Delete | | WR 2412-0356 |
+| EKR 🆗 | 3 | Delete | Duplicates LKR | WR 2412-0356 |
 | EXP | 1 | :question: Move to bib record | Check whether this is correct (bib 007183258) |
-| FIN | 75 | Delete | Cannot be sure that it would be appropriate in bib record |
-| G01 | 1 | Delete | Duplicates 001 |
+| FIN 🆗 | 75 | Delete | Cannot be sure that it would be appropriate in bib record | WR 2412-0356 |
+| G01 🆗 | 1 | Delete | Duplicates 001 | WR 2412-0356 |
 | G61 | 1 | Move to 561 | |
 | G62 | 1 | ❓ check | Should be 562 note, but shelfmark in note does not match record (016264661; bib 012651442) |
-| GKR | 9 | Delete | Duplicates LKR |
-| HMN | 3 | Delete | |
-| I01 | 2 | Delete | Duplicates 001 |
-| J01 | 1 | Delete | Duplicates 001 |
-| L R | 1 | Delete | Duplicates LKR |
+| GKR 🆗 | 9 | Delete | Duplicates LKR | WR 2412-0356 |
+| HMN 🆗 | 3 | Delete | | WR 2412-0356 |
+| I01 🆗 | 2 | Delete | Duplicates 001 | WR 2412-0356 |
+| J01 🆗 | 1 | Delete | Duplicates 001 | WR 2412-0356 |
+| L R 🆗 | 1 | Delete | Duplicates LKR | WR 2412-0356 |
 | L52 | 3 | Move to or merge with 852 | |
-| LCR | 1 | Delete | Duplicates LKR |
-| LET | 1 | Delete | |
-| M01 | 1 | Delete | No data in field |
-| NPA | 1 | Delete | Duplicates LKR |
-| NPL | 1 | Delete | |
+| LCR 🆗 | 1 | Delete | Duplicates LKR | WR 2412-0356 |
+| LET 🆗 | 1 | Delete | | WR 2412-0356 |
+| M01 🆗 | 1 | Delete | No data in field | WR 2412-0356 |
+| NPA 🆗 | 1 | Delete | Duplicates LKR | WR 2412-0356 |
+| NPL 🆗 | 1 | Delete | | WR 2412-0356 |
 | NQN | 1 | Move to AQN | |
-| OA1 | 1 | Delete | Duplicates 001 |
-| P01 | 8 | Delete | No data in field |
-| PKR | 13 | Delete | Duplicates LKR |
-| Q01 | 2 | Delete | No data in field |
+| OA1 🆗 | 1 | Delete | Duplicates 001 | WR 2412-0356 |
+| P01 🆗 | 8 | Delete | No data in field | WR 2412-0356 |
+| PKR 🆗 | 13 | Delete | Duplicates LKR | WR 2412-0356 |
+| Q01 🆗 | 2 | Delete | No data in field | WR 2412-0356 |
 | SF= | 2 | Move to 852 | |
 | SID | 2 | Move to bib record | |
 | SML | 1 | Move to 852 | |
 | SNK | 1 | Move to 852 | |
 | SRC | 1 | Move to bib record | |
 | TAG | 1 | Move to 852 | |
-| TEM | 1 | Delete | Appears to be temporary shelfmark; valid 852 already present |
-| TOC | 1 | Delete | |
-| X01 | 2 | Delete | Duplicates 001 |
+| TEM 🆗 | 1 | Delete | Appears to be temporary shelfmark; valid 852 already present | WR 2412-0356 |
+| TOC 🆗 | 1 | Delete | | WR 2412-0356 |
+| X01 🆗 | 2 | Delete | Duplicates 001 | WR 2412-0356 |
 | XXX | 1 | Move to 852 | |
