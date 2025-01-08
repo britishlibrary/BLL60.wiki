@@ -147,6 +147,7 @@ Fields which are valid for the holdings format, but which are not normally used 
 | cat :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 | CCS | CCS-Supplied Identifier | Local data field |  | 824 | 824 |
 | CFI :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
+| CKR :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 2 | 2 |
 | CNC | Cancellation Notes | Local data field | obsolete | 337731 | 337734 |
 | CTR | Acquisitions Country Code ID | Local data field |  | 747418 | 747426 |
 | D01 :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 7 | 7 |
