@@ -63,7 +63,7 @@ Rows marked 🆗 have been fixed
 | 597 🆗 | 1 | Move to 957 | | WR 2412-0714 |
 | 600 | 1 | Move to bib record | |
 | 648 | 1 | Move to bib record | |
-| 650 | 5 | 018658567, 007851451 - Delete (not appropriate);<br/>Others - Move to bib record | |
+| 650 | 6 | 018658567, 007851451 - Delete (not appropriate);<br/>Others - Move to bib record | |
 | 651 | 3 | 019028587 - Move to 561;<br/>019925262 - Move to 562;<br/>Others - Move to bib record | |
 | 652 🆗 | 7 | Move to 562 | | WR 2412-0714 |
 | 653 🆗 | 1 | Move to 563 | | WR 2412-0714 |
