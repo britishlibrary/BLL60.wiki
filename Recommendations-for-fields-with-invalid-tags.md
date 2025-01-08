@@ -98,6 +98,7 @@ Rows marked 🆗 have been fixed
 | `01 🆗 | 1 | Delete | | WR 2412-0356 |
 | 00E 🆗 | 2 | Delete | | WR 2412-0356 |
 | 0O8 🆗 | 1 | Delete | | WR 2412-0356 |
+| 85B | 1 | Move to 852 | Appeared 2023-08-07: 020061757 | |
 | 85Y 🆗 | 1 | Move to 852 | | WR 2412-0714 |
 | 8SM 🆗 | 1 | Delete | | WR 2412-0356 |
 | A01 🆗 | 1 | Delete | | WR 2412-0356 |
@@ -108,17 +109,18 @@ Rows marked 🆗 have been fixed
 | AT  🆗 | 1 | Delete | | WR 2412-0356 |
 | B01 🆗 | 1 | Delete | | WR 2412-0356 |
 | BUF 🆗 | 4 | Delete | Looks more like a FIN field than a BUF field | WR 2412-0356 |
-| C52 | 12 | Move to or merge with 852 | |
+| C52 | 13 | Move to or merge with 852 | |
 | cat 🆗 | 1 | Delete | | WR 2412-0356 |
 | CFI 🆗 | 1 | Delete | Cannot be sure that it would be appropriate in bib record | WR 2412-0356 |
-| D01 🆗 | 7 | Delete | | WR 2412-0356 |
+| CKR | 2 | Delete | 019783318 | |
+| D01 | 8 | Delete | | WR 2412-0356 ; 020129759 added 2023-10-23 |
 | E01 🆗 | 4 | Delete | | WR 2412-0356 |
 | E08 🆗 | 1 | Delete | | WR 2412-0356 |
 | E52 🆗 | 1 | Delete | | WR 2412-0356 |
 | EC  🆗 | 1 | Delete | | WR 2412-0356 |
 | EKR 🆗 | 3 | Delete | Duplicates LKR | WR 2412-0356 |
 | EXP | 1 | :question: Move to bib record | Check whether this is correct (bib 007183258) |
-| FIN 🆗 | 75 | Delete | Cannot be sure that it would be appropriate in bib record | WR 2412-0356 |
+| FIN | 76 | Delete | Cannot be sure that it would be appropriate in bib record | WR 2412-0356 ; 010016925 added 2023-08-23 |
 | G01 🆗 | 1 | Delete | Duplicates 001 | WR 2412-0356 |
 | G61 | 1 | Move to 561 | |
 | G62 | 1 | ❓ check | Should be 562 note, but shelfmark in note does not match record (016264661; bib 012651442) |
@@ -147,4 +149,4 @@ Rows marked 🆗 have been fixed
 | TEM 🆗 | 1 | Delete | Appears to be temporary shelfmark; valid 852 already present | WR 2412-0356 |
 | TOC 🆗 | 1 | Delete | | WR 2412-0356 |
 | X01 🆗 | 2 | Delete | Duplicates 001 | WR 2412-0356 |
-| XXX 🆗 | 1 | Move to 852 | | WR 2412-0714 |
+| XXX | 2 | Move to 852 | | WR 2412-0714 ; 020082129 added 2023-10-19 |
